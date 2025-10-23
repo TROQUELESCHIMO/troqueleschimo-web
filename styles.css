@@ -1,0 +1,67 @@
+/* ---------------------------------------------
+   Troqueles Chimo — Bootstrap custom styles
+   --------------------------------------------- */
+:root{
+  --tc-dark:#111;
+  --tc-accent:#d32f2f;
+}
+
+body{ letter-spacing:.1px; }
+
+.tracking{ letter-spacing:.08em; }
+
+.bg-construct{
+  background: linear-gradient(90deg, rgba(0,0,0,.04), rgba(0,0,0,.02));
+}
+
+.hero-box{ background:#fff; }
+.placeholder-hero{
+  background: repeating-linear-gradient(
+    45deg,#f1f3f5,#f1f3f5 10px,#e9ecef 10px,#e9ecef 20px
+  );
+  min-height: 280px;
+  border: 2px dashed #ced4da;
+}
+
+.placeholder-media{
+  background: repeating-linear-gradient(
+    135deg,#f8f9fa,#f8f9fa 12px,#eef1f4 12px,#eef1f4 24px
+  );
+}
+
+.feature-list .badge{ font-weight:600; }
+
+/* Gallery placeholders */
+.placeholder-card{
+  width:100%;
+  height:100%;
+  background:
+    linear-gradient(0deg, rgba(255,255,255,.2), rgba(255,255,255,.2)),
+    repeating-linear-gradient(135deg,#f1f3f5,#f1f3f5 12px,#e9ecef 12px,#e9ecef 24px);
+  border: 2px dashed #ced4da;
+}
+
+/* Logo clarity */
+.logo-gva{
+  max-height: 80px;
+  object-fit: contain;
+  filter: contrast(110%);
+}
+
+/* Footer */
+footer{
+  background: radial-gradient(100% 100% at 0% 0%, #ffffff 0%, #f6f7f9 100%);
+}
+
+/* Smooth anchor offsets */
+[id]::before{
+  content: "";
+  display: block;
+  height: 90px;
+  margin-top: -90px;
+  visibility: hidden;
+}
+
+@media (min-width: 992px){
+  header#inicio{ padding-top: 5rem; padding-bottom: 5rem; }
+}
